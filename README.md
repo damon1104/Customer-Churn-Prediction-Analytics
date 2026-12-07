@@ -208,12 +208,4 @@ Run all cells to reproduce analysis and model training.
 - Interactive Power BI dashboard
 - Actionable customer retention insights
 
----
 
-## Author
-
-**Abhideep Bishui**  
-B.Tech, Computer Science and Engineering  
-Indian Institute of Technology Guwahati
-
-GitHub: https://github.com/abhideep193
